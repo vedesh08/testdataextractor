@@ -13,7 +13,7 @@ A single-page HTML tool that extracts test data from exam question images and ge
 
 ## How to Use
 
-### 1. Prepare Your Folder Structure
+### 1. Prepare Your Folder Structure by using [VectorSort](https://vectorsort.vercel.app/)
 
 Organize your `.png` question images in this hierarchy:
 ```
